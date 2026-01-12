@@ -1,0 +1,36 @@
+# Ignore dependencies
+node_modules
+.sst
+
+# Build outputs
+.next
+.open-next
+out
+
+# Python
+__pycache__
+*.pyc
+.venv
+.uv
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test
+coverage

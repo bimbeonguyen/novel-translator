@@ -1,0 +1,16 @@
+[project]
+name = "docutranslate-functions"
+version = "0.1.0"
+description = "Python Lambda functions for DocuTranslate document processing"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.uv.workspace]
+members = [
+    "docling_converter",
+    "docx_processor",
+    "pptx_processor",
+    "xlsx_processor",
+    "epub_processor",
+    "task_router",
+]
